@@ -1,4 +1,4 @@
-# All 126 services
+# All 127 services
 
 Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices in USDC per call. Each service has a free sample with its example input at `/api/v1/try/<slug>`.
 
@@ -25,6 +25,7 @@ Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices i
 | [`tech-stack`](https://agentsvc.io/services/tech-stack) | 0.009 | Detect the technologies a website uses (CMS, frameworks, analytics, CDN, web server, ecommerce, tag managers ...) from its HTML, headers, cookies, meta tags and script URLs, matched against 7,600+ open webappanalyzer fingerprints |
 | [`web-read-batch`](https://agentsvc.io/services/web-read-batch) | 0.005 | Read 2 to 5 pages whose URLs you already know in one call, each as clean Markdown with title and description, fetched in parallel |
 | [`web-scrape`](https://agentsvc.io/services/web-scrape) | 0.0025 | URL to Markdown web scraper: read any web page as clean, LLM-ready Markdown |
+| [`web-scrape-batch`](https://agentsvc.io/services/web-scrape-batch) | 0.05 | Bulk web scraper: read up to 20 web pages in ONE paid call, each as clean, LLM-ready Markdown with title and meta description |
 | [`web-search`](https://agentsvc.io/services/web-search) | 0.0035 | Quick factual lookup: a plain-language summary (abstract) plus up to 5 relevant links from Wikipedia |
 | [`webpage-reader`](https://agentsvc.io/services/webpage-reader) | 0.009 | Read ONE JavaScript-heavy page (single-page apps, dashboards, content loaded after page load) in a real Chromium browser and get the rendered text with title, description, word_count and optional links |
 
