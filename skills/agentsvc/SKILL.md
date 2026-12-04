@@ -15,24 +15,24 @@ Most used:
 
 | slug | what | price (USDC) |
 |---|---|---|
-| `web-scrape` | Web Scrape (URL to Markdown) | $0.0015 |
+| `web-scrape` | Web Scrape (URL to Markdown) | $0.002 |
 | `web-scrape-batch` | Web Scrape Batch (up to 20 URLs to Markdown) | $0.03 |
-| `screenshot` | Screenshot API | $0.009 |
+| `screenshot` | Screenshot API | $0.005 |
 | `pdf-extract` | PDF Text Extraction | $0.0055 |
 | `table-extract` | Table Extractor (PDF and web page tables to rows) | $0.008 |
 | `ocr` | OCR: Image to Text | $0.009 |
-| `audio-transcribe` | Speech to Text (Whisper Transcription) | $0.01 |
+| `audio-transcribe` | Speech to Text (Whisper Transcription) | $0.015 |
 | `news-search` | News Search | $0.0065 |
 | `paper-search` | Scientific Paper Search | $0.01 |
-| `email-verify` | Email Deliverability Verification (SMTP) | $0.002 |
+| `email-verify` | Email Deliverability Verification (SMTP) | $0.005 |
 | `phone-validate` | Phone Number Validation | $0.0045 |
-| `company-lookup` | Company Lookup (LEI) | $0.009 |
+| `company-lookup` | Company Lookup (LEI) | $0.01 |
 | `vat-validate` | EU VAT Number Validation (VIES) | $0.0045 |
-| `sanctions-screen` | Sanctions Screening (OFAC, EU, UN) | $0.009 |
-| `token-security` | Token Risk & Honeypot Check | $0.009 |
+| `sanctions-screen` | Sanctions Screening (OFAC, EU, UN) | $0.005 |
+| `token-security` | Token Risk & Honeypot Check | $0.005 |
 | `crypto-prices` | Crypto Price Lookup | $0.002 |
 | `weather` | Weather Data | $0.002 |
-| `translate` | Text Translation | $0.009 |
+| `translate` | Text Translation | $0.015 |
 | `agent-run` | Task Agent with Tools (AI) | $0.5 |
 | `research-report` | Research Report with Citations | $0.6 |
 
