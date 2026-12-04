@@ -1,6 +1,6 @@
 ---
 name: agentsvc
-description: Pay-per-call web tools for AI agents from agentsvc.io (131 services): web pages to Markdown, screenshots, PDF, OCR and table extraction, audio transcription, news and paper search, email, phone, company, VAT and sanctions checks, crypto and token risk data. Pays per call with USDC via x402 (Base, Solana, Polygon, Arbitrum) or with a prepaid credit token, no API key or signup. Use when a task needs live web data, page content, file extraction or a validation that the model cannot do on its own.
+description: "Pay-per-call web tools for AI agents from agentsvc.io (131 services): web pages to Markdown, screenshots, PDF, OCR and table extraction, audio transcription, news and paper search, email, phone, company, VAT and sanctions checks, crypto and token risk data. Pays per call with USDC via x402 (Base, Solana, Polygon, Arbitrum) or with a prepaid credit token, no API key or signup. Use when a task needs live web data, page content, file extraction or a validation that the model cannot do on its own."
 ---
 
 # agentsvc.io
