@@ -1,6 +1,6 @@
 ---
 name: agentsvc
-description: "Pay-per-call web tools for AI agents from agentsvc.io (132 services): web pages to Markdown, screenshots, PDF, OCR and table extraction, audio transcription, news and paper search, email, phone, company, VAT and sanctions checks, crypto and token risk data. Pays per call with USDC via x402 (Base, Solana, Polygon, Arbitrum) or with a prepaid credit token, no API key or signup. Use when a task needs live web data, page content, file extraction or a validation that the model cannot do on its own."
+description: "Pay-per-call web tools for AI agents from agentsvc.io (133 services): web pages to Markdown, screenshots, PDF, OCR and table extraction, audio transcription, news and paper search, email, phone, company, VAT and sanctions checks, crypto and token risk data. Pays per call with USDC via x402 (Base, Solana, Polygon, Arbitrum) or with a prepaid credit token, no API key or signup. Use when a task needs live web data, page content, file extraction or a validation that the model cannot do on its own."
 ---
 
 # agentsvc.io
@@ -9,7 +9,7 @@ Every service is one HTTP call: `POST https://agentsvc.io/api/v1/proxy/{slug}` w
 
 ## Pick a service
 
-Search all 132 services by task (free): `GET https://agentsvc.io/api/v1/services` returns slug, description, input_schema, example_input and price for each. The full guide for agents is https://agentsvc.io/llms-full.txt.
+Search all 133 services by task (free): `GET https://agentsvc.io/api/v1/services` returns slug, description, input_schema, example_input and price for each. The full guide for agents is https://agentsvc.io/llms-full.txt.
 
 Most used:
 
@@ -34,6 +34,7 @@ Most used:
 | `weather` | Weather Data | $0.002 |
 | `translate` | Text Translation | $0.015 |
 | `agent-run` | Task Agent with Tools (AI) | $0.5 |
+| `chat-mini` | Chat Completions (Ministral 3 8B, cheapest, OpenAI format) | $0.002 |
 | `chat` | Chat Completions (Mistral Small 4, OpenAI format) | $0.003 |
 | `research-report` | Research Report with Citations | $0.6 |
 
