@@ -115,6 +115,8 @@ Agent2Agent (0.3) server at `https://agentsvc.io/a2a` (JSON-RPC) and `https://ag
 
 Both pay with a credit token or from a wallet via x402 and turn any selection of services into framework tools with the live input schemas.
 
+Agent Skill (Claude Code, Codex, Cursor and other agents that read SKILL.md): `npx skills add agentsvc/agentsvc` installs [skills/agentsvc](skills/agentsvc/SKILL.md).
+
 ## Examples
 
 - [x402-token-check-before-swap](https://github.com/agentsvc/x402-token-check-before-swap): a trading agent asks ALLOW, CAUTION or BLOCK and who is buying before it swaps (TypeScript).
@@ -140,7 +142,7 @@ The OpenAI SDK has no x402 support, so either give it a fetch that pays x402 (fo
 
 ## No wallet?
 
-Buy a prepaid credit token at https://agentsvc.io/credits and send it as `Authorization: Bearer asvc_cr_...`. Each call is deducted from the balance.
+Get $0.10 free start credit at https://agentsvc.io/start (email code, no card) or buy a prepaid credit token at https://agentsvc.io/credits, then send it as `Authorization: Bearer asvc_cr_...`. Each call is deducted from the balance, failed calls are refunded.
 
 ## Machine-readable
 
