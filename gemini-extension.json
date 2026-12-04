@@ -1,0 +1,11 @@
+{
+  "name": "agentsvc",
+  "version": "1.0.0",
+  "description": "133 pay-per-call tools for agents: web pages to Markdown, screenshots, PDF/OCR/tables, news search, company and sanctions checks, crypto token risk, EU LLM chat (Mistral), speech to text. Paid per call with x402 (USDC) or a free start credit token.",
+  "mcpServers": {
+    "agentsvc": {
+      "httpUrl": "https://agentsvc.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
