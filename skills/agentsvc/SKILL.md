@@ -47,8 +47,9 @@ Most used:
 3. **Try first**: `POST https://agentsvc.io/api/v1/try/{slug}` runs the example input for free (a few calls per day).
 
 ```bash
+printf 'Authorization: Bearer %s\n' "$AGENTSVC_TOKEN" | \
 curl -X POST https://agentsvc.io/api/v1/proxy/web-scrape \
-  -H "Authorization: Bearer $AGENTSVC_TOKEN" \
+  -H @- \
   -H "Content-Type: application/json" \
   -d '{"url":"https://example.com"}'
 ```
