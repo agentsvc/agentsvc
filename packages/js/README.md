@@ -1,6 +1,6 @@
 # agentsvc (JavaScript)
 
-Pay-per-call tools for AI agents from [agentsvc.io](https://agentsvc.io): 120+ web, data and crypto APIs (web scraping to Markdown, token safety checks, smart-money tracking, agent memory and inbox, PDF and OCR, company data, and more), paid per call in USDC via [x402](https://x402.org). No account, no subscription. Ready-made tools for the **Vercel AI SDK** and **LangChain.js**.
+Pay-per-call tools for AI agents from [agentsvc.io](https://agentsvc.io): 130+ web, data and crypto APIs (web scraping to Markdown, token safety checks, smart-money tracking, agent memory and inbox, PDF and OCR, company data, and more), paid per call in USDC via [x402](https://x402.org). No account, no subscription. Ready-made tools for the **Vercel AI SDK** and **LangChain.js**.
 
 ```bash
 npm i agentsvc
