@@ -112,8 +112,10 @@ Agent2Agent (0.3) server at `https://agentsvc.io/a2a` (JSON-RPC) and `https://ag
 |---|---|---|
 | JavaScript | `npm i agentsvc` ([packages/js](packages/js)) | Vercel AI SDK (`agentsvc/ai-sdk`), LangChain.js (`agentsvc/langchain`) |
 | Python | `pip install agentsvc` ([packages/python](packages/python)) | LangChain (`agentsvc.langchain`), CrewAI (`agentsvc.crewai`) |
+| n8n | community node `n8n-nodes-agentsvc` ([packages/n8n-nodes-agentsvc](packages/n8n-nodes-agentsvc)) | n8n workflows and the n8n AI Agent (as a tool) |
+| LlamaIndex | `pip install llama-index-tools-agentsvc` ([agentsvc/llama-index-tools-agentsvc](https://github.com/agentsvc/llama-index-tools-agentsvc)) | `AgentsvcToolSpec` for LlamaIndex agents |
 
-Both pay with a credit token or from a wallet via x402 and turn any selection of services into framework tools with the live input schemas.
+The JavaScript and Python packages pay with a credit token or from a wallet via x402 and turn any selection of services into framework tools with the live input schemas. The n8n node and the LlamaIndex tools pay with a credit token (free start credit at https://agentsvc.io/start).
 
 Agent Skill (Claude Code, Codex, Cursor and other agents that read SKILL.md): `npx skills add agentsvc/agentsvc` installs [skills/agentsvc](skills/agentsvc/SKILL.md).
 

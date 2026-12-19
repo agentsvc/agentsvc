@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-agentsvc.agentsvc",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Utility"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/agentsvc/agentsvc/tree/main/packages/n8n-nodes-agentsvc#get-a-token"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/agentsvc/agentsvc/tree/main/packages/n8n-nodes-agentsvc#readme"
+			}
+		]
+	}
+}
