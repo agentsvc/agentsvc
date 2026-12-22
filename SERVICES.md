@@ -1,4 +1,4 @@
-# All 142 services
+# All 145 services
 
 Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices in USDC per call. Each service has a free sample with its example input at `/api/v1/try/<slug>`.
 
@@ -84,6 +84,7 @@ Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices i
 | [`erc20-info`](https://agentsvc.io/services/erc20-info) | 0.0045 | Read an ERC20 token contract on Base, Ethereum or IOTA EVM mainnet: name, symbol, decimals, total supply, and optionally the balance of one holder address |
 | [`evm-tx`](https://agentsvc.io/services/evm-tx) | 0.002 | Look up a transaction on Base, Ethereum or IOTA EVM mainnet: status (success, failed, pending or not_found), block, confirmations, timestamp, from, to, ETH value, gas used, fee, method id and decoded ERC20 transfers with symbols and amounts |
 | [`federal-register`](https://agentsvc.io/services/federal-register) | 0.004 | Federal Register search: US federal rules, proposed rules, notices and presidential documents (executive orders) from federalregister.gov, newest or most relevant first |
+| [`hacker-news`](https://agentsvc.io/services/hacker-news) | 0.002 | Hacker News front page and search: the current top, new, best, Ask HN, Show HN or jobs stories, or a full-text search of all stories by relevance or date |
 | [`holidays`](https://agentsvc.io/services/holidays) | 0.003 | Public and bank holidays for 200+ countries and their regions (states, cantons) for any year, with local names |
 | [`invoice-extract`](https://agentsvc.io/services/invoice-extract) | 0.02 | Invoice data extraction for accounting agents: PDF, photo or XRechnung / ZUGFeRD / Factur-X XML to JSON (number, dates, seller and buyer with VAT ID, line items, tax per rate, totals, IBAN, payment terms) |
 | [`iota-address`](https://agentsvc.io/services/iota-address) | 0.002 | Everything about an IOTA mainnet address or IOTA name (alice.iota): IOTA balance and every other coin with symbol, staked IOTA per validator with estimated rewards, USD value, the IOTA name pointing to it and its latest outgoing transactions |
@@ -107,6 +108,7 @@ Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices i
 | [`trends-hot`](https://agentsvc.io/services/trends-hot) | 0.0155 | What is trending right now: Hacker News top stories, GitHub trending repositories (stars today/week/month), most-read Wikipedia articles (any language edition), Google News top stories per country, Baidu realtime hot searches and Bilibili popular videos (China) |
 | [`vin-decode`](https://agentsvc.io/services/vin-decode) | 0.0035 | Decode a 17-character vehicle identification number with NHTSA vPIC: make, model, model year, trim, body, doors, engine (cylinders, displacement, hp, fuel, electrification), drive, transmission, manufacturer and plant |
 | [`weather`](https://agentsvc.io/services/weather) | 0.002 | Weather forecast and current weather for any city or lat,lon worldwide, from MET Norway: daily forecast up to 10 days plus optional hourly forecast up to 48 hours |
+| [`wikipedia-summary`](https://agentsvc.io/services/wikipedia-summary) | 0.002 | Wikipedia summary of any topic, person, place, company or concept: pass a search query and get the best-matching article with title, one-line description, plain-text summary, URL, thumbnail, Wikidata id, coordinates for places and the other close matches, in one call |
 
 ## Crypto, DeFi and finance
 
@@ -120,6 +122,7 @@ Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices i
 | [`crypto-prices`](https://agentsvc.io/services/crypto-prices) | 0.002 | Crypto price and token price lookup: live spot price and 24h change for BTC, ETH, SOL and other coins by ticker, or for any DEX-traded token by chain:address, in USD and other currencies |
 | [`defi-tvl`](https://agentsvc.io/services/defi-tvl) | 0.002 | DeFi data from DefiLlama in four modes |
 | [`defi-yields`](https://agentsvc.io/services/defi-yields) | 0.0055 | Find DeFi yield pools across 400+ protocols and 100+ chains (DefiLlama data): APY split into base and reward, 30-day mean APY, 7-day APY change, TVL, stablecoin flag, impermanent-loss risk |
+| [`ens-resolve`](https://agentsvc.io/services/ens-resolve) | 0.002 | ENS name resolver: turn an ENS name such as vitalik.eth into its Ethereum address, or an address back into its primary ENS name, read directly from the ENS contracts on Ethereum mainnet |
 | [`erc20-transfers`](https://agentsvc.io/services/erc20-transfers) | 0.004 | Recent Transfer events of an ERC-20 token (newest first, up to 50): tx, time, from, to, amount in token units |
 | [`evm-balance`](https://agentsvc.io/services/evm-balance) | 0.002 | Read the ETH and USDC balance of any address on Base mainnet (chain 8453) straight from the chain, plus transaction count and how many x402 calls the USDC covers |
 | [`exchange-rates`](https://agentsvc.io/services/exchange-rates) | 0.0045 | Currency exchange rates (forex): official ECB reference rates for about 30 currencies (USD, GBP, CHF, JPY, CNY, ...), published every working day around 16:00 CET, cross rates for any base among them |

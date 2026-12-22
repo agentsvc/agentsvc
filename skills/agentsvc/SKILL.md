@@ -1,6 +1,6 @@
 ---
 name: agentsvc
-description: Buy 142 pay-per-call web services for agents (web scraping to Markdown, screenshots, PDF, OCR and table extraction, news and paper search, company, VAT and sanctions checks, email and phone verification, crypto and token risk data, speech to text and more) with USDC on Base, Solana, Polygon or Arbitrum via x402, or with a prepaid credit token when there is no wallet. No API keys. Use when a task needs live web data, page content, files converted or validated.
+description: Buy 145 pay-per-call web services for agents (web scraping to Markdown, screenshots, PDF, OCR and table extraction, news and paper search, company, VAT and sanctions checks, email and phone verification, crypto and token risk data, speech to text and more) with USDC on Base, Solana, Polygon or Arbitrum via x402, or with a prepaid credit token when there is no wallet. No API keys. Use when a task needs live web data, page content, files converted or validated.
 ---
 
 # agentsvc skill
@@ -85,6 +85,9 @@ Base URL: https://agentsvc.io. Every service is `POST /api/v1/proxy/{slug}` with
 - agent-readiness-check ($0.020): Agent readiness check: can AI agents and assistants find and read this website? Score 0 to 100 with grade, and the fixes to raise it, ready to paste: robots.txt lines and a draft llms.txt built from the site. Example: {"url":"https://agentsvc.io/"}
 - federal-register ($0.004): Federal Register search: US federal rules, proposed rules, notices and presidential documents (executive orders) from federalregister.gov, newest or most relevant first. Example: {"query":"stablecoin","agencies":["SEC"],"types":["proposed_rule","rule"],"limit":3}
 - brand-extract ($0.003): Brand extract: the visual identity of any website as JSON. Example: {"url":"https://www.wikimedia.org"}
+- wikipedia-summary ($0.002): Wikipedia summary of any topic, person, place, company or concept: pass a search query and get the best-matching article with title, one-line description, plain-text summary, URL, thumbnail, Wikidata id, coordinates for places and the other close matches, in one call. Example: {"query":"Ada Lovelace"}
+- hacker-news ($0.002): Hacker News front page and search: the current top, new, best, Ask HN, Show HN or jobs stories, or a full-text search of all stories by relevance or date. Example: {"list":"top","limit":5,"comments":1}
+- ens-resolve ($0.002): ENS name resolver: turn an ENS name such as vitalik.eth into its Ethereum address, or an address back into its primary ENS name, read directly from the ENS contracts on Ethereum mainnet. Example: {"name":"vitalik.eth"}
 - uuid ($0.002): UUID generator: fresh UUID v4 (random) or v7 (time-ordered, sortable) identifiers from a cryptographically secure generator, one or up to 1000 per call. Example: {"count":2,"version":7}
 - hash ($0.002): Hash: cryptographic hash or HMAC of any text, SHA-256 by default, also SHA-512, SHA-384, SHA-224, SHA-1, MD5, SHA3-256, SHA3-512, BLAKE2b and BLAKE2s, as hex, base64 or base64url. Example: {"text":"hello world","algorithm":"sha256"}
 - random ($0.002): Random number generator: cryptographically secure random integers in any range (optionally unique, like dice or a lottery draw), floats in [0, 1), hex or base64url tokens, a random pick from your list or a full shuffle. Example: {"type":"integer","min":1,"max":49,"count":6,"unique":true}
