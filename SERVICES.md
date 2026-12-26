@@ -1,4 +1,4 @@
-# All 145 services
+# All 146 services
 
 Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices in USDC per call. Each service has a free sample with its example input at `/api/v1/try/<slug>`.
 
@@ -125,6 +125,7 @@ Generated from the live catalog at https://agentsvc.io/api/v1/services. Prices i
 | [`ens-resolve`](https://agentsvc.io/services/ens-resolve) | 0.002 | ENS name resolver: turn an ENS name such as vitalik.eth into its Ethereum address, or an address back into its primary ENS name, read directly from the ENS contracts on Ethereum mainnet |
 | [`erc20-transfers`](https://agentsvc.io/services/erc20-transfers) | 0.004 | Recent Transfer events of an ERC-20 token (newest first, up to 50): tx, time, from, to, amount in token units |
 | [`evm-balance`](https://agentsvc.io/services/evm-balance) | 0.002 | Read the ETH and USDC balance of any address on Base mainnet (chain 8453) straight from the chain, plus transaction count and how many x402 calls the USDC covers |
+| [`evm-encode`](https://agentsvc.io/services/evm-encode) | 0.002 | ABI encode and decode for EVM transactions, with a safety check before your agent signs |
 | [`exchange-rates`](https://agentsvc.io/services/exchange-rates) | 0.0045 | Currency exchange rates (forex): official ECB reference rates for about 30 currencies (USD, GBP, CHF, JPY, CNY, ...), published every working day around 16:00 CET, cross rates for any base among them |
 | [`gas-price`](https://agentsvc.io/services/gas-price) | 0.002 | Current gas prices on Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain and Avalanche: gas price, base fee, low/medium/high priority fee in gwei, native token USD price and estimated USD cost of an ETH transfer, ERC20 transfer and swap |
 | [`hyperliquid`](https://agentsvc.io/services/hyperliquid) | 0.0045 | Hyperliquid perpetual futures market data: mark and oracle price, 24h change, hourly funding rate and funding APR, open interest (coins and USD), 24h volume, max leverage |

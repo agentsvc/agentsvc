@@ -1,6 +1,6 @@
 # n8n-nodes-agentsvc
 
-n8n community node for [agentsvc.io](https://agentsvc.io), a catalog of 145 pay-per-call web and data services (email verification, news search, web scraping, web search, crypto news, domain checks, IP lookup, sanctions screening and more). One node, usable in normal workflows and as a tool for the n8n AI Agent.
+n8n community node for [agentsvc.io](https://agentsvc.io), a catalog of 146 pay-per-call web and data services (email verification, news search, web scraping, web search, crypto news, domain checks, IP lookup, sanctions screening and more). One node, usable in normal workflows and as a tool for the n8n AI Agent.
 
 [Installation](#installation) · [Get a token](#get-a-token) · [Operations](#operations) · [Examples](#examples) · [Pricing](#pricing) · [Errors](#errors-and-billing)
 
@@ -33,7 +33,7 @@ You can add more credit later by paying with USDC (x402 top-up, see <https://age
 | Domain | Check | `domain-check` | Domain |
 | IP Address | Look Up | `ip-lookup` | IP Address |
 | Sanction Check | Screen | `sanctions-screen` | Name, Type, Match Threshold, Max Matches |
-| Any Service | Call | any of the 145 | Service (dropdown, loaded live), Input (JSON) |
+| Any Service | Call | any of the 146 | Service (dropdown, loaded live), Input (JSON) |
 
 **Any Service** lists every service with its price. The JSON input follows the schema of that service; see <https://agentsvc.io/api/v1/services> or `https://agentsvc.io/services/<slug>.md`.
 
